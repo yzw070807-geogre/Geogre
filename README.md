@@ -22,3 +22,4 @@ uv run ruff format --check .
 ## 学习记录
 
 - `learning/2026-12-22-tools-round/` Z3 推理、SymPy 符号推导、three.js 参数化场景、just 命令链、Piper 本地中文 TTS；含选型审查与拒绝清单
+- `learning/2026-12-22-tools-round2/` yt-dlp、auto-editor、pysubs2、DuckDB、ruptures、arch、Hypothesis、mido、hyperfine、fd、ShellCheck；11 个工具实跑验证与拒绝清单
