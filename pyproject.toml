@@ -1,0 +1,16 @@
+[project]
+name = "first-repo"
+version = "0.1.0"
+description = "George's first repository"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["ruff", "pre-commit", "pytest", "ty"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
