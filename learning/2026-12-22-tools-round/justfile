@@ -1,0 +1,17 @@
+# Run all learning exercises with one command: just check
+python := env_var_or_default("PYTHON", "python3")
+
+default:
+    @just --list
+
+check: z3 kelly three
+    @echo "all exercises passed"
+
+z3:
+    {{python}} z3_puzzle.py
+
+kelly:
+    {{python}} kelly_sympy.py
+
+three:
+    node three_scene.mjs
